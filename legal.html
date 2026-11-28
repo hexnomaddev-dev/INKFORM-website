@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Legal, Licensing &amp; Contact — INKFORM</title>
+  <meta name="description" content="Terms of Use, dual open-source engine and proprietary app licensing boundary, third-party open-source attributions, and developer contact for INKFORM.">
+  <link rel="icon" href="./assets/inkform-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Literata:opsz,wght@7..72,500;7..72,600;7..72,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="INKFORM Home">
+        <img src="./assets/inkform-mark.svg" alt="" width="36" height="36">
+        <span>
+          <span class="brand-name">INKFORM</span>
+          <span class="brand-sub">Android Studio</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="./index.html">Overview</a></li>
+          <li><a href="./privacy.html">Privacy Policy</a></li>
+          <li><a href="./legal.html" aria-current="page">Legal &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="doc-header">
+      <div class="container">
+        <span class="eyebrow">Terms · Licensing · Contact</span>
+        <h1>Legal &amp; Contact</h1>
+        <p class="lead">
+          Effective date: <span class="placeholder">[Insert publication date]</span> · Publisher: Hexnomad Dev (<span class="placeholder">[PLACEHOLDER: Legal Entity / Jurisdiction]</span>).
+        </p>
+      </div>
+    </section>
+
+    <section class="doc-body">
+      <div class="container doc-prose">
+        <section id="terms">
+          <h2>1. Terms of Use</h2>
+          <p>By installing or using the INKFORM Android application, you agree to these Terms of Use:</p>
+          <ul>
+            <li><strong>Licence to use the app:</strong> Subject to purchasing or lawfully obtaining INKFORM through Google Play or another authorized distribution channel, Hexnomad Dev grants you a personal, non-exclusive, non-transferable licence to install and use the application on compatible Android devices for personal or commercial artwork creation.</li>
+            <li><strong>Ownership of your artwork:</strong> You retain full ownership and copyright over photographs you import and artwork you export using INKFORM.</li>
+            <li><strong>Restrictions on the proprietary app:</strong> Except where permitted by applicable law or covered by the separate MIT License on the <code>core/</code> engine, you may not redistribute, resell, or republish the INKFORM Android application package, user interface, branding, or visual assets.</li>
+            <li><strong>No warranty &amp; limitation of liability:</strong> To the maximum extent permitted by applicable law, INKFORM is provided “as is” without warranties of any kind. Always keep backups of your original photographs. <span class="placeholder">[PLACEHOLDER: Review statutory consumer-rights &amp; governing-law clause for your jurisdiction]</span></li>
+            <li><strong>Refunds &amp; billing:</strong> App purchases and refunds are handled exclusively by Google Play (or the store through which you purchased INKFORM) under that store’s refund policy.</li>
+          </ul>
+        </section>
+
+        <section id="licensing">
+          <h2>2. Product &amp; Open-Source Licensing Boundary</h2>
+          <p>INKFORM separates its portable image-processing engine from its proprietary Android application:</p>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Component</th>
+                <th>License</th>
+                <th>Scope</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>INKFORM Core Engine</strong> (<code>core/</code>)</td>
+                <td>MIT License (public repository coming soon)</td>
+                <td>E-paper dithering, hardware display profiles, optical simulation, BMP encoder, and creative-effect algorithms.</td>
+              </tr>
+              <tr>
+                <td><strong>INKFORM Android App</strong> (<code>app/</code>)</td>
+                <td>Proprietary (All Rights Reserved)</td>
+                <td>Jetpack Compose interface, navigation, branding, emblem, icons, and product experience by Hexnomad Dev.</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="third-party">
+          <h2>3. Third-Party Open-Source Attributions</h2>
+          <p>Based directly on <code>app/build.gradle.kts</code>, <code>core/</code>, and <code>AppInfo.kt</code>, INKFORM incorporates or derives from the following third-party open-source components, each retaining its own license:</p>
+          <ul>
+            <li><strong>Kotlin Standard Library &amp; Kotlinx Coroutines</strong> — Apache License 2.0.</li>
+            <li><strong>AndroidX, Jetpack Compose, Material 3 &amp; ExifInterface</strong> — Apache License 2.0.</li>
+            <li><strong>Delaunator (Kotlin port for Adaptive Triangulation)</strong> — Derived from Mapbox Delaunator, ISC License.</li>
+            <li><strong>Adaptive Robust Geometric Predicates</strong> — Based on Jonathan Richard Shewchuk’s robust predicates, Public Domain.</li>
+            <li><strong>Literata &amp; Inter Typefaces</strong> — SIL Open Font License 1.1.</li>
+          </ul>
+          <p class="support-note">Display names such as Amazon Kindle, Rakuten Kobo, ONYX BOOX, PocketBook, and reMarkable are referenced solely to describe hardware screen dimensions and grayscale/color capabilities; INKFORM is an independent application and is not affiliated with or endorsed by those manufacturers.</p>
+        </section>
+
+        <section id="support-disclosure">
+          <h2>4. Voluntary Support (Ko-fi)</h2>
+          <p>Optional voluntary tips can be sent via <a href="https://ko-fi.com/hexnomaddev" target="_blank" rel="noopener noreferrer">https://ko-fi.com/hexnomaddev</a>. Ko-fi contributions are voluntary donations to support independent development and are completely separate from purchasing the paid INKFORM Android application; they do not confer an app licence, unlock features, or entitle the sender to custom development.</p>
+        </section>
+
+        <section id="contact">
+          <h2>5. Developer Contact &amp; Support</h2>
+          <ul>
+            <li><strong>Developer:</strong> Hexnomad Dev</li>
+            <li><strong>Support &amp; privacy email:</strong> <a href="mailto:hexnomad.dev@gmail.com">hexnomad.dev@gmail.com</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/hexnomaddev-dev" target="_blank" rel="noopener noreferrer">https://github.com/hexnomaddev-dev</a></li>
+            <li><strong>Voluntary support:</strong> <a href="https://ko-fi.com/hexnomaddev" target="_blank" rel="noopener noreferrer">https://ko-fi.com/hexnomaddev</a></li>
+            <li><strong>Google Play listing:</strong> <span class="placeholder">[PLACEHOLDER: Google Play Store URL once published]</span></li>
+          </ul>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; Hexnomad Dev · INKFORM for Android (v0.8.3)</p>
+      <ul class="footer-nav">
+        <li><a href="./index.html">Overview</a></li>
+        <li><a href="./privacy.html">Privacy Policy</a></li>
+        <li><a href="./legal.html">Legal &amp; Contact</a></li>
+        <li><a href="https://github.com/hexnomaddev-dev" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://ko-fi.com/hexnomaddev" target="_blank" rel="noopener noreferrer">Ko-fi</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('primary-nav');
+      if (!btn || !nav) return;
+      btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', String(open));
+      });
+    })();
+  </script>
+</body>
+</html>

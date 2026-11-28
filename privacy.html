@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — INKFORM</title>
+  <meta name="description" content="Official INKFORM Privacy Policy detailing local on-device image processing, Android permissions, Google Play licensing and Play Integrity verification, and optional Ko-fi support.">
+  <link rel="icon" href="./assets/inkform-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Literata:opsz,wght@7..72,500;7..72,600;7..72,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="INKFORM Home">
+        <img src="./assets/inkform-mark.svg" alt="" width="36" height="36">
+        <span>
+          <span class="brand-name">INKFORM</span>
+          <span class="brand-sub">Android Studio</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="./index.html">Overview</a></li>
+          <li><a href="./privacy.html" aria-current="page">Privacy Policy</a></li>
+          <li><a href="./legal.html">Legal &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="doc-header">
+      <div class="container">
+        <span class="eyebrow">Privacy Policy</span>
+        <h1>INKFORM Privacy Policy</h1>
+        <p class="lead">
+          <strong>Effective date:</strong> <span class="placeholder">[Insert publication date]</span> ·
+          <strong>Last updated:</strong> <span class="placeholder">[Insert publication date]</span> ·
+          <strong>Developer:</strong> Hexnomad Dev ·
+          <strong>Contact:</strong> <a href="mailto:hexnomad.dev@gmail.com">hexnomad.dev@gmail.com</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="doc-body">
+      <div class="container doc-prose">
+        <p>INKFORM is an image-processing application developed by Hexnomad Dev. This Privacy Policy explains what information is handled when you use INKFORM, why Android permissions are requested, and how external services such as Google Play and Ko-fi are involved.</p>
+
+        <div class="callout">
+          <strong>Our privacy commitment:</strong> Your images are processed on your device. INKFORM does not upload your photographs or artwork to an INKFORM server for processing or storage. Image decoding, dithering, colour conversion, display simulation, Pixel Art, String Art, and other creative effects are performed locally on your device. INKFORM does not operate a cloud image-processing service.
+        </div>
+        <p>This commitment concerns image processing by INKFORM. If you choose to share an image with another app, use a cloud-backed file provider, or visit an external service, that service may handle information under its own privacy policy.</p>
+
+        <section>
+          <h2>1. Information INKFORM handles</h2>
+          <h3>Images and image information</h3>
+          <p>When you select an image, INKFORM accesses the selected image so it can decode and process it on your device. Depending on the feature and Android’s file provider, the app may read image content and basic file or image properties such as:</p>
+          <ul>
+            <li>File name and MIME type.</li>
+            <li>Image dimensions and file size.</li>
+            <li>Image orientation information stored in EXIF metadata.</li>
+            <li>A content URI supplied by Android to access the selected file.</li>
+          </ul>
+          <p>The app uses this information to display images, create previews, apply effects, and save the result. Image content is not sent to Hexnomad Dev for processing.</p>
+
+          <h3>App settings and preferences</h3>
+          <p>INKFORM stores app preferences locally, such as theme and haptic settings, selected display and rendering options, export preferences, custom profiles, and limited prompt or usage state used to avoid repeatedly showing the same in-app prompts. These preferences support the operation of the app. They are not an online user profile and are not used by INKFORM for advertising or behavioural analytics.</p>
+          <p>Android device backup settings may affect whether eligible app data is included in a backup managed by your Android or Google account. Backup and restore are controlled by Android and your device/account settings.</p>
+
+          <h3>Information we do not collect for our own analytics or advertising</h3>
+          <p>INKFORM does not require you to create an account. INKFORM does not use advertising or behavioural analytics to build a profile of your activity, and does not access your advertising ID for those purposes. We do not collect your photographs, contact list, precise location, microphone recordings, or camera captures for INKFORM’s own service. INKFORM does not include an in-app account system.</p>
+        </section>
+
+        <section>
+          <h2>2. Local image processing</h2>
+          <p>Image processing takes place on your device:</p>
+          <ol>
+            <li>You select an image using an Android image or file selection interface, or grant access to the image library for the in-app gallery.</li>
+            <li>INKFORM reads the selected image through Android’s content/file access mechanisms.</li>
+            <li>The image is decoded into working image data in device memory.</li>
+            <li>INKFORM’s processing engine applies the selected conversion, dithering, simulation, or creative effect locally.</li>
+            <li>You choose whether to save or share the result.</li>
+          </ol>
+          <p>INKFORM does not upload the original image, intermediate working image, or generated result to an INKFORM processing server. Some Android file providers can represent cloud-backed files; if you select such a file, the provider itself may download or retrieve it as part of fulfilling your request. That activity is controlled by the provider, not by an INKFORM image-upload service.</p>
+        </section>
+
+        <section>
+          <h2>3. Android permissions and access</h2>
+          <p>INKFORM requests image access only to support image selection and its in-app gallery. The exact permission presented depends on your Android version and the access you choose.</p>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>Why it is used</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>READ_MEDIA_IMAGES</code></td>
+                <td>Allows the in-app gallery to display images available in shared device media on supported Android versions.</td>
+              </tr>
+              <tr>
+                <td><code>READ_MEDIA_VISUAL_USER_SELECTED</code></td>
+                <td>Supports Android’s selected/partial photo-library access on supported versions, so you can limit which images the app can see.</td>
+              </tr>
+              <tr>
+                <td><code>READ_EXTERNAL_STORAGE</code> (older Android versions only)</td>
+                <td>Provides read access to shared images on older Android versions where this permission is required.</td>
+              </tr>
+              <tr>
+                <td><code>WRITE_EXTERNAL_STORAGE</code> (Android 9 and older only)</td>
+                <td>Supports saving exported files to public shared storage on older Android versions.</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>The app’s gallery reads image entries and related display information, such as file name, dimensions, MIME type, and date added, to show a browsable image list and thumbnails. Gallery access is read-only; it is not permission to upload images. On newer Android versions, INKFORM uses Android’s media-storage mechanisms to save exports without requesting the legacy public-storage write permission.</p>
+          <p>You can manage or revoke image permissions in Android Settings. If you revoke access, some gallery functions may no longer be available, but you can still use supported system selection flows to choose individual files.</p>
+        </section>
+
+        <section>
+          <h2>4. Saving, exporting and sharing</h2>
+          <p>When you export an image, INKFORM creates the selected output locally and saves it to the destination you choose. Depending on Android version and export format, exports may be saved through Android MediaStore to an INKFORM folder in Pictures or Downloads, or to app-specific storage.</p>
+          <p>When you explicitly choose to share an image, Android opens the system sharing interface and passes the selected file to the app or destination you choose. The receiving app or service then handles the image under its own terms and privacy policy. Hexnomad Dev does not control how another app uses information you choose to share with it.</p>
+        </section>
+
+        <section>
+          <h2>5. Google Play purchase and app-integrity verification</h2>
+          <p>INKFORM is distributed as a paid application through Google Play. To protect the app and verify legitimate installations, the production app uses Google Play’s app-licensing and Play Integrity mechanisms.</p>
+          <p>As part of these checks, the app requests an integrity result from Google Play services and sends the required verification token and associated request information to the INKFORM verification service. The verification service checks the result with Google’s supported verification mechanisms and uses the response to assess app recognition, installation integrity, and Google Play licensing/entitlement.</p>
+          <p>Depending on the verification request and Google’s response, this process can involve technical information such as:</p>
+          <ul>
+            <li>The integrity token and request-binding information.</li>
+            <li>The app identity and version needed to validate the request.</li>
+            <li>The integrity and app-recognition verdicts returned by Google.</li>
+            <li>The Google Play licensing/entitlement verdict.</li>
+            <li>Technical request and verification status information needed to prevent replay or abuse and troubleshoot verification.</li>
+          </ul>
+          <p>This information is used for app licensing, security, fraud prevention, and protection against modified or unauthorised copies. It is not used to process, inspect, or transmit your photographs. <strong>Image content is not included in app-integrity or purchase-verification requests.</strong></p>
+          <p>Google Play services and Google process information under Google’s own terms and privacy documentation. The INKFORM verification service processes verification information only for the security and licensing purposes described above. <span class="placeholder">[Before publication: confirm verification-service operator &amp; logging details]</span></p>
+        </section>
+
+        <section>
+          <h2>6. Optional support through Ko-fi</h2>
+          <p>INKFORM may provide an optional link to support Hexnomad Dev through Ko-fi: <a href="https://ko-fi.com/hexnomaddev" target="_blank" rel="noopener noreferrer">https://ko-fi.com/hexnomaddev</a>.</p>
+          <p>Supporting the developer is voluntary. A donation is not required to use INKFORM, does not purchase the app, and does not unlock features or provide a licence.</p>
+          <p>If you choose to open Ko-fi, you leave INKFORM and interact directly with Ko-fi. Ko-fi may collect information such as account details, contact details, and payment information according to the information you provide and the services you use. Payment processing is handled by Ko-fi and its payment providers, not by INKFORM. INKFORM does not receive or store your full payment-card or bank-account details. Ko-fi’s own privacy policy and terms apply to information you provide on its website.</p>
+        </section>
+
+        <section>
+          <h2>7. Internet access and third-party services</h2>
+          <p>INKFORM’s image-processing functions operate locally and do not require images to be sent to a cloud processing service. The production app uses network communication only for the services and functions disclosed in this Policy, including Google Play/app-integrity verification and opening the optional external Ko-fi support page when you choose it. Google Play and Ko-fi operate under their own privacy terms. The app does not use advertising networks or behavioural analytics SDKs.</p>
+        </section>
+
+        <section>
+          <h2>8. Data storage, retention and deletion</h2>
+          <p>App preferences and temporary image-processing data are stored locally on your device. Working image data is used to generate previews and exports. INKFORM does not retain your photographs on an INKFORM cloud account or image server.</p>
+          <p>You can remove locally stored app data by clearing INKFORM’s storage or uninstalling the app. Exported images that you saved to shared storage are separate files and are not necessarily deleted when the app is uninstalled; you can delete those files using your device’s file or gallery app.</p>
+          <p>Verification information sent to the INKFORM licensing service is retained only for the period required for licensing, security, fraud prevention, and service operation, in accordance with the service’s retention configuration and applicable law. <span class="placeholder">[Before publication: state confirmed verification retention period]</span> Information held by Google, Ko-fi, Android backup services, or an app you choose to share with is subject to that provider’s own retention and deletion controls.</p>
+        </section>
+
+        <section>
+          <h2>9. Security</h2>
+          <p>We use reasonable technical and organisational measures appropriate to the information handled by INKFORM. App-integrity and licensing checks help identify unauthorised or modified installations. No software, device, or internet transmission can be guaranteed to be completely secure. You should keep your device and operating system updated and use the device’s security controls.</p>
+        </section>
+
+        <section>
+          <h2>10. Children’s privacy</h2>
+          <p>INKFORM is not designed to collect personal information from children, and it does not require an account. We do not knowingly collect children’s personal information for advertising or behavioural profiling. If you believe personal information has been provided to Hexnomad Dev in connection with INKFORM, contact us using the details below so we can review the request.</p>
+        </section>
+
+        <section>
+          <h2>11. Your choices</h2>
+          <p>You can:</p>
+          <ul>
+            <li>Choose which images to import.</li>
+            <li>Grant full or selected image-library access, where Android supports it.</li>
+            <li>Revoke image permissions in Android Settings.</li>
+            <li>Choose where to save exported images.</li>
+            <li>Decide whether to share an image with another app.</li>
+            <li>Choose whether to visit Ko-fi or make a voluntary donation.</li>
+            <li>Clear INKFORM’s local app data or uninstall the app.</li>
+          </ul>
+          <p>Google Play account and purchase settings are managed through Google Play. Ko-fi account and donation information is managed through Ko-fi.</p>
+        </section>
+
+        <section>
+          <h2>12. Changes to this Privacy Policy</h2>
+          <p>We may update this Policy when INKFORM’s features, security mechanisms, third-party services, or legal requirements change. The latest version will be published at the official INKFORM Privacy Policy URL, with its updated date shown at the top. If a change materially affects how information is handled, we will provide any notice required by applicable law or Google Play policy.</p>
+        </section>
+
+        <section>
+          <h2>13. Contact us</h2>
+          <p>For privacy questions or requests relating to INKFORM, contact:</p>
+          <ul>
+            <li><strong>Developer:</strong> Hexnomad Dev</li>
+            <li><strong>Email:</strong> <a href="mailto:hexnomad.dev@gmail.com">hexnomad.dev@gmail.com</a></li>
+            <li><strong>Website:</strong> <span class="placeholder">[Insert official INKFORM website URL]</span></li>
+          </ul>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; Hexnomad Dev · INKFORM for Android (v0.8.3)</p>
+      <ul class="footer-nav">
+        <li><a href="./index.html">Overview</a></li>
+        <li><a href="./privacy.html">Privacy Policy</a></li>
+        <li><a href="./legal.html">Legal &amp; Contact</a></li>
+        <li><a href="https://github.com/hexnomaddev-dev" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://ko-fi.com/hexnomaddev" target="_blank" rel="noopener noreferrer">Ko-fi</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('primary-nav');
+      if (!btn || !nav) return;
+      btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', String(open));
+      });
+    })();
+  </script>
+</body>
+</html>

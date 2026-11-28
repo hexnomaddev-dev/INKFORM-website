@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INKFORM — On-Device E-Paper &amp; Creative Image Studio for Android</title>
+  <meta name="description" content="A quiet, private, and ad-free Android studio for turning photographs into e-paper artwork and creative engraving, string art, continuous-line, and pixel-art studies—processed locally on your device.">
+  <link rel="icon" href="./assets/inkform-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Literata:opsz,wght@7..72,500;7..72,600;7..72,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="INKFORM Home">
+        <img src="./assets/inkform-mark.svg" alt="" width="36" height="36">
+        <span>
+          <span class="brand-name">INKFORM</span>
+          <span class="brand-sub">Android Studio</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="./index.html" aria-current="page">Overview</a></li>
+          <li><a href="./privacy.html">Privacy Policy</a></li>
+          <li><a href="./legal.html">Legal &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Android · On-Device Processing</span>
+          <h1>A quiet, private studio for turning photographs into e-paper artwork.</h1>
+          <p class="lead">
+            INKFORM converts your photographs for real e-paper displays and transforms them into deterministic engraving, string art, stipple, continuous-line, and pixel-art studies—processed locally on your device, with no account, no cloud image uploads, and no ads.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#workspaces">Explore workspaces</a>
+            <span class="btn btn-coming-soon" aria-disabled="true">
+              Open-source core on GitHub <span class="btn-badge">Coming soon</span>
+            </span>
+          </div>
+          <div class="trust-row" aria-label="Privacy and architecture highlights">
+            <span>100% on-device image processing</span>
+            <span>No ads or behavioural analytics</span>
+            <span>14 hardware display profiles</span>
+            <span>11 creative effects</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="phone-frame" role="region" aria-roledescription="carousel" aria-label="INKFORM mobile display and effect previews">
+            <div class="phone-screen">
+              <div class="phone-topbar">
+                <div class="phone-topbar-brand">
+                  <img src="./assets/inkform-mark.svg" alt="" width="24" height="24">
+                  <span>
+                    <span class="phone-topbar-title">INKFORM</span>
+                    <span class="phone-topbar-tab" id="carousel-workspace">Creative Effects</span>
+                  </span>
+                </div>
+                <span class="phone-pill">On-device</span>
+              </div>
+
+              <div class="carousel-stage">
+                <figure class="carousel-slide is-active" data-workspace="Creative Effects" data-title="Guilloché" data-sub="Banknote security engraving">
+                  <img src="./assets/effect-guilloche.png" alt="INKFORM mobile preview showing Guilloché banknote security engraving on the red deer stag">
+                </figure>
+                <figure class="carousel-slide" data-workspace="E-Paper Studio" data-title="E-Ink Display" data-sub="16-level Floyd–Steinberg Carta simulation">
+                  <img src="./assets/effect-eink-studio.png" alt="INKFORM mobile preview showing 16-level Floyd–Steinberg e-paper dithering on the red deer stag">
+                </figure>
+                <figure class="carousel-slide" data-workspace="Creative Effects" data-title="String Art" data-sub="Circular pin-and-thread reconstruction">
+                  <img src="./assets/effect-string-art.png" alt="INKFORM mobile preview showing circular pin-and-thread String Art">
+                </figure>
+                <figure class="carousel-slide" data-workspace="Creative Effects" data-title="TSP / Sketch Art" data-sub="Two-pass sweeping continuous-line study">
+                  <img src="./assets/effect-tsp-sketch.png" alt="INKFORM mobile preview showing two-pass Residual-Guided Sketch sweeping curves">
+                </figure>
+                <figure class="carousel-slide" data-workspace="Creative Effects" data-title="Pixel Art" data-sub="8-bit retro grid with ordered Bayer dithering">
+                  <img src="./assets/effect-pixel-art.png" alt="INKFORM mobile preview showing 8-bit Pixel Art on the red deer stag">
+                </figure>
+              </div>
+
+              <div class="carousel-meta">
+                <div>
+                  <span class="carousel-label-title" id="carousel-title">Guilloché</span>
+                  <span class="carousel-label-sub" id="carousel-sub">Banknote security engraving</span>
+                </div>
+                <span class="phone-pill" id="carousel-counter">1 / 5</span>
+              </div>
+
+              <div class="carousel-controls">
+                <button class="carousel-btn" type="button" id="carousel-prev" aria-label="Previous preview">&#8249;</button>
+                <div class="carousel-dots" role="tablist" aria-label="Choose preview slide">
+                  <button class="carousel-dot" type="button" role="tab" aria-selected="true" aria-label="Guilloché" data-index="0"></button>
+                  <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-label="E-Ink Display" data-index="1"></button>
+                  <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-label="String Art" data-index="2"></button>
+                  <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-label="TSP Sketch Art" data-index="3"></button>
+                  <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-label="Pixel Art" data-index="4"></button>
+                </div>
+                <button class="carousel-btn" type="button" id="carousel-next" aria-label="Next preview">&#8250;</button>
+              </div>
+            </div>
+            <p class="phone-caption">Swipe or click arrows to preview E-Ink &amp; Creative Effects</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-paper" id="workspaces">
+      <div class="container">
+        <div class="section-intro">
+          <h2>Five focused workspaces, built for tactile control</h2>
+          <p>Every conversion runs locally on your Android device with a pinned preview canvas, Result/Original/Split comparison, full-screen pinch-to-zoom inspection, and deterministic output between preview and export.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3>E-Paper Studio</h3>
+            <p>Target 14 built-in hardware profiles (Kindle, Kobo, BOOX, PocketBook, reMarkable) or create custom displays. Tune tonal curves, grayscale levels, ordered or error-diffusion dithering, and optional optical display simulation.</p>
+          </article>
+          <article class="card">
+            <h3>Creative Effects</h3>
+            <p>Transform any photograph—or try the bundled red deer stag sample—across 11 deterministic on-device styles, then export full-resolution PNGs or send the artwork straight into E-Paper Studio.</p>
+          </article>
+          <article class="card">
+            <h3>Compare, Bulk &amp; Displays</h3>
+            <p>Compare dithering and display settings side by side, batch-convert multiple photos into PNG, BMP, or STORE ZIP archives with per-image overrides, and manage custom hardware display profiles.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="creative-effects">
+      <div class="container">
+        <div class="section-intro">
+          <h2>Eleven deterministic creative styles</h2>
+          <p>Rendered directly from INKFORM’s on-device processing engine using the bundled red deer stag photograph. Every effect uses deterministic seeding so preview and full-resolution export stay consistent.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="art-card">
+            <img src="./assets/effect-guilloche.png" alt="Red deer stag rendered with INKFORM Guilloché banknote security engraving curves" width="360" height="540" loading="lazy">
+            <figcaption class="art-card-body">
+              <h3>Guilloché</h3>
+              <p>Interwoven banknote security ribbons and rosettes modulated by image tone.</p>
+            </figcaption>
+          </figure>
+          <figure class="art-card">
+            <img src="./assets/effect-string-art.png" alt="Red deer stag reconstructed with INKFORM circular pin-and-thread String Art" width="360" height="540" loading="lazy">
+            <figcaption class="art-card-body">
+              <h3>String Art</h3>
+              <p>Greedy error-minimizing circular pin-and-thread chords preserving highlights.</p>
+            </figcaption>
+          </figure>
+          <figure class="art-card">
+            <img src="./assets/effect-tsp-sketch.png" alt="Red deer stag rendered with INKFORM two-pass Residual-Guided Sketch sweeping curves" width="360" height="540" loading="lazy">
+            <figcaption class="art-card-body">
+              <h3>TSP / Sketch Art</h3>
+              <p>Two-pass sweeping continuous-line shading with bright-region protection.</p>
+            </figcaption>
+          </figure>
+          <figure class="art-card">
+            <img src="./assets/effect-pixel-art.png" alt="Red deer stag transformed into 8-bit retro pixel art with ordered Bayer dithering" width="360" height="540" loading="lazy">
+            <figcaption class="art-card-body">
+              <h3>Pixel Art</h3>
+              <p>8-bit, 16-bit, and 32-bit retro grids with median-cut palettes and dithering.</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="effect-pills" aria-label="All eleven creative effects">
+          <span class="pill">Stipple (Monochrome &amp; OKLab Colour)</span>
+          <span class="pill">Radial Interference</span>
+          <span class="pill">Topographic Lines</span>
+          <span class="pill">Adaptive Triangulation (Delaunator)</span>
+          <span class="pill">ASCII</span>
+          <span class="pill">Crosshatch</span>
+          <span class="pill">Ordered Dithering</span>
+          <span class="pill">String Art</span>
+          <span class="pill">Guilloché</span>
+          <span class="pill">TSP Art</span>
+          <span class="pill">Pixel Art (8/16/32-bit)</span>
+        </div>
+
+        <div class="coming-soon-note">
+          <strong>More effects coming soon</strong>
+          <span>New ways to turn your images into artwork are on the way.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-paper" id="privacy-summary">
+      <div class="container">
+        <div class="card-grid card-grid-2">
+          <article class="card">
+            <h3>Local image processing, zero cloud uploads</h3>
+            <p>Your photographs are decoded, dithered, and transformed strictly on your device. INKFORM includes no ads or behavioural analytics; network communication in the production release is limited to Google Play purchase/Play Integrity verification and optional external links you choose to open.</p>
+            <p><a href="./privacy.html">Read the full Privacy Policy &rarr;</a></p>
+          </article>
+          <article class="card">
+            <h3>Open-source core, private app</h3>
+            <p>The portable image-processing engine in <code>core/</code> is open source under the MIT License (repository publication coming soon). The INKFORM Android application, Compose interface, branding, and product experience remain proprietary to Hexnomad Dev.</p>
+            <p><a href="./legal.html">Review Terms, Licensing &amp; Contact &rarr;</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support">
+      <div class="container">
+        <div class="support-box">
+          <div>
+            <h2>Support independent development</h2>
+            <p>INKFORM is built independently by Hexnomad Dev. If you enjoy the project or want to chip in toward ongoing e-paper research and new creative effects, you can leave a voluntary tip on Ko-fi.</p>
+            <p class="support-note">Voluntary Ko-fi support is completely optional and separate from purchasing the paid INKFORM Android application. Tips do not unlock features or substitute for an app licence.</p>
+          </div>
+          <div>
+            <a class="btn btn-secondary" href="https://ko-fi.com/hexnomaddev" target="_blank" rel="noopener noreferrer">Support on Ko-fi</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; Hexnomad Dev · INKFORM for Android (v0.8.3)</p>
+      <ul class="footer-nav">
+        <li><a href="./index.html">Overview</a></li>
+        <li><a href="./privacy.html">Privacy Policy</a></li>
+        <li><a href="./legal.html">Legal &amp; Contact</a></li>
+        <li><a href="https://github.com/hexnomaddev-dev" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://ko-fi.com/hexnomaddev" target="_blank" rel="noopener noreferrer">Ko-fi</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('primary-nav');
+      if (btn && nav) {
+        btn.addEventListener('click', function () {
+          var open = nav.classList.toggle('is-open');
+          btn.setAttribute('aria-expanded', String(open));
+        });
+      }
+
+      var slides = Array.prototype.slice.call(document.querySelectorAll('.carousel-slide'));
+      var dots = Array.prototype.slice.call(document.querySelectorAll('.carousel-dot'));
+      var titleEl = document.getElementById('carousel-title');
+      var subEl = document.getElementById('carousel-sub');
+      var wsEl = document.getElementById('carousel-workspace');
+      var cntEl = document.getElementById('carousel-counter');
+      var prevBtn = document.getElementById('carousel-prev');
+      var nextBtn = document.getElementById('carousel-next');
+      var idx = 0;
+
+      function setSlide(nextIdx) {
+        if (!slides.length) return;
+        idx = (nextIdx + slides.length) % slides.length;
+        slides.forEach(function (s, i) { s.classList.toggle('is-active', i === idx); });
+        dots.forEach(function (d, i) { d.setAttribute('aria-selected', String(i === idx)); });
+        var active = slides[idx];
+        if (titleEl) titleEl.textContent = active.getAttribute('data-title') || '';
+        if (subEl) subEl.textContent = active.getAttribute('data-sub') || '';
+        if (wsEl) wsEl.textContent = active.getAttribute('data-workspace') || '';
+        if (cntEl) cntEl.textContent = (idx + 1) + ' / ' + slides.length;
+      }
+
+      if (prevBtn) prevBtn.addEventListener('click', function () { setSlide(idx - 1); });
+      if (nextBtn) nextBtn.addEventListener('click', function () { setSlide(idx + 1); });
+      dots.forEach(function (d) {
+        d.addEventListener('click', function () {
+          setSlide(parseInt(d.getAttribute('data-index'), 10) || 0);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
